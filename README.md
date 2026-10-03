@@ -6,7 +6,7 @@ I am a passionate Full Stack Developer with 1+ year of experience in building hi
 - 🔭 I recently worked at **Acutech Solutions Pvt Ltd** as a Software Developer.
 - 🎓 Pursuing **MCA** from Jain University, Bangalore.
 - ⚡ Tech Stack: **Next.js, React, Node.js, MongoDB, TypeScript**.
-- 📫 Reach me at: **pushpannajipg700@gmail.com**
+- 📫 Reach me at: **pushpanajipg700@gmail.com**
 
 ---
 
